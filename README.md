@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Study Snap - Meeting Recording Bot
 
 Automated bot to join web meetings, record audio/video via `ffmpeg` display capture, and stream the recording to S3. Support highly concurrent recordings via a robust Queue-Worker system.
@@ -38,3 +39,6 @@ This returns an immediate JSON response indicating the job was successfully queu
 }
 ```
 The resulting `.mp4` will be streamed directly to S3 and lifecycle updates will be logged sequentially.
+=======
+# studysnap
+>>>>>>> ff5d6e361af30db33bd2e26d995b5aa2df6909ab
